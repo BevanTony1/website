@@ -1,6 +1,5 @@
-import NextLink from "next/link";
 import { differenceInCalendarYears } from "date-fns";
-import { ArrowRightIcon, MapPinIcon } from "lucide-react";
+import { FileTextIcon, MapPinIcon } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -71,9 +70,9 @@ const Hero = () => {
 
         <div className="flex flex-wrap items-center gap-2">
           <Button asChild size="lg" className="h-10 rounded-full px-5">
-            <NextLink href="/project">
-              View my projects <ArrowRightIcon />
-            </NextLink>
+            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+              <FileTextIcon /> Resume
+            </a>
           </Button>
           {SOCIALS.map((social) => (
             <Button
